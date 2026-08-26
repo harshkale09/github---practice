@@ -1,1 +1,2 @@
 This is my first file uploaded to GitHub.
+I am learning GitHub step by step.
